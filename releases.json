@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "product": "sfxindex",
+  "releases": {
+    "win32": null,
+    "darwin": null
+  }
+}
