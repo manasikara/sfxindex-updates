@@ -4,7 +4,9 @@ SFXIndex for Windows and direct-distribution macOS checks the same [release mani
 
 ## Downloads
 
-There are currently no public SFXIndex downloads listed here. This page will link to the official download location when the first release is available.
+[Download SFXIndex from Gumroad](https://statinger.gumroad.com/l/uycsfk) for Windows and macOS.
+
+Already own SFXIndex? Sign in to your [Gumroad Library](https://gumroad.com/library) and open SFXIndex to download the update.
 
 ## Release maintenance
 
