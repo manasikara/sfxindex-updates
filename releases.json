@@ -2,7 +2,11 @@
   "schemaVersion": 1,
   "product": "sfxindex",
   "releases": {
-    "win32": null,
+    "win32": {
+      "version": "1.0.0",
+      "build": 7,
+      "notes": "Windows 1.0.0 build 7: SFXIndex and WAVEINDEX can use separate Portable Indexes in the same sample folder. SFXIndex can read a recognized older index and saves future changes to its own file. Removed a stray zero from the library list."
+    },
     "darwin": null
   }
 }
