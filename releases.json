@@ -4,13 +4,13 @@
   "releases": {
     "win32": {
       "version": "1.0.0",
-      "build": 7,
-      "notes": "Windows 1.0.0 build 7: SFXIndex and WAVEINDEX can use separate Portable Indexes in the same sample folder. SFXIndex can read a recognized older index and saves future changes to its own file. Removed a stray zero from the library list."
+      "build": 8,
+      "notes": "Windows 1.0.0 build 8: Autoplay now retries a temporary startup error on mapped and UNC shares. Portable Index saves recover from temporary locks, and first-time saves work on older Time Capsule shares."
     },
     "darwin": {
       "version": "1.0.0",
-      "build": 7,
-      "notes": "macOS 1.0.0 build 7: SFXIndex uses a dedicated Portable Index so the same sample folder can also be used in Waveindex. Saved indexes support colons in folder and file names on macOS."
+      "build": 8,
+      "notes": "macOS 1.0.0 build 8: SFXIndex prepares mounted NAS libraries at startup and retries temporary Autoplay errors. Portable Index saves recover from temporary locks, and first-time saves work on older Time Capsule shares."
     }
   }
 }
